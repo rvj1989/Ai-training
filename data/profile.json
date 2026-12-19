@@ -1,0 +1,72 @@
+{
+  "name": "Jagadeesan Rajalakshmi Vellaichamy",
+  "short": "Jagadeesan",
+  "title": "Data & AI Professional",
+  "tagline": "Data Analytics · Big Data Analytics · Machine Learning",
+  "summary": "MS in Big Data Analytics from the United Kingdom, with expertise in PySpark, Azure cloud computing and machine learning. I build scalable big data pipelines, develop AI/ML solutions and deploy cloud-native analytics systems, with a research-oriented mindset and a passion for teaching and mentoring in emerging technologies.",
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/jagadeesan-rajalakshmi-vellaichamy-47169490/",
+    "email": "jagadeeshan@live.com"
+  },
+  "stats": [
+    { "value": "14+", "label": "Years in analytics" },
+    { "value": "30%", "label": "Faster Spark jobs after migration" },
+    { "value": "$70k", "label": "Infrastructure saved on SAS Viya move" },
+    { "value": "120+", "label": "Analysts onboarded" }
+  ],
+  "experience": [
+    {
+      "company": "Entain plc", "role": "Servicing Manager", "place": "Manchester, UK",
+      "period": "Dec 2023 – Feb 2025", "type": "Contract",
+      "points": [
+        "Led an ML model predicting customer betting behaviour to classify the risk of reaching loss thresholds, supporting customer protection.",
+        "Applied NLP to manually settled betting comments to surface patterns, improve settlement accuracy and reduce disputes.",
+        "Built the Quarterly Shop Performance Dashboard tracking operational KPIs across shop locations, on a semantic data model fed by structured and unstructured sources.",
+        "Built a shop compliance BI dashboard covering e-learning, legal visits, age verification, machine alerts and customer KYC."
+      ],
+      "award": "Nominated for Retail Rockers Awards 2024 for the SG & AML thresholds dashboard, with automated high-risk alerts and GDPR-compliant security."
+    },
+    {
+      "company": "Gulf Consulting FZE, Dubai", "role": "AI/ML Architect", "place": "Dubai",
+      "period": "May 2022 – Nov 2023", "type": "Contract",
+      "points": [
+        "Developed and deployed real-time predictive churn models on streaming data and Spark for an Iraqi telecom company.",
+        "Led migration of Spark batch jobs from Hortonworks (HDP) to Cloudera (CDP), building a new framework and upgrading code to the latest Spark.",
+        "Managed Oozie job scheduling and platform compatibility on CDP."
+      ],
+      "award": "Cut data processing time by 30% by optimising Spark batch jobs during the migration."
+    },
+    {
+      "company": "Mr. Cooper Mortgage US (Rocket India)", "role": "Principal Quantitative Analyst", "place": "India",
+      "period": "Apr 2016 – Aug 2021", "type": "Full time",
+      "points": [
+        "Built and monitored critical risk models: workout propensity, REO auction exception, customer risk score and credit models.",
+        "Designed a web fallout model that reduced IVR call volume and cost by 30%.",
+        "Led a headcount analysis project that cut over-hiring costs by around 40%.",
+        "Built customer segmentation that lifted retention from 8% to 28% across stores.",
+        "Migrated risk models from Base SAS to SAS Viya, decommissioning 4 servers, saving about $70k and onboarding 120+ analysts.",
+        "Mentored analysts and interns on Python, SAS and R standards and performance tuning."
+      ],
+      "award": null
+    },
+    {
+      "company": "Customer Analytics India Pvt Ltd", "role": "Senior Data Analyst", "place": "India",
+      "period": "Mar 2014 – Mar 2016", "type": "Full time", "points": [], "award": null
+    },
+    {
+      "company": "HCL Technologies", "role": "Data Analyst", "place": "India",
+      "period": "Jul 2011 – Feb 2014", "type": "Full time", "points": [], "award": null
+    }
+  ],
+  "education": [
+    { "degree": "MSc Big Data Analytics", "school": "Sheffield Hallam University, UK", "period": "Sep 2021 – Dec 2023", "note": "Distinction" },
+    { "degree": "BE Computer Science and Engineering", "school": "Anna University, Chennai", "period": "2007 – 2011", "note": "First Class" }
+  ],
+  "skills": [
+    { "group": "Languages", "items": ["Python", "SQL", "PySpark", "SparkR", "SAS Viya", "R", "Bash"] },
+    { "group": "ML & Python stack", "items": ["pandas", "numpy", "scikit-learn", "plotly", "NLP", "Streamlit", "matplotlib"] },
+    { "group": "Cloud & big data", "items": ["Azure Data Factory", "Azure ML", "Synapse", "Databricks", "Event Hubs", "Stream Analytics"] },
+    { "group": "BI & visualisation", "items": ["Power BI", "Tableau", "Dashboards", "KPI monitoring"] },
+    { "group": "Data & modelling", "items": ["SQL Server", "Azure SQL", "MySQL", "PostgreSQL", "Oracle", "Star & snowflake schemas", "ETL"] }
+  ]
+}
